@@ -23,6 +23,9 @@ Spin up disposable RHEL/Fedora/Debian/Ubuntu VMs with cloud-init in seconds, wit
 ### [md-preview-tool](https://github.com/manumaiden/md-preview-tool)
 Local Docker tool that turns markdown into rich text you can paste into a ticketing tool that no longer understands markdown syntax but does preserve formatting. Live preview, customizable signature/templates, zero backend.
 
+### [glucose-watch-bridge](https://github.com/manumaiden/glucose-watch-bridge)
+Self-hosted pipeline that brings FreeStyle Libre 2 CGM readings to any smartwatch that mirrors Android notifications — n8n polling, Nightscout history, ntfy push alerts with configurable thresholds, and a "pipeline down" alert. Unofficial, not a medical device.
+
 ---
 
 ## 🛠️ **Tech Stack**
