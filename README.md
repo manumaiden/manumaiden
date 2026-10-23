@@ -21,7 +21,7 @@ Diagnose network interface renaming on any systemd-based Linux system by reading
 Spin up disposable RHEL/Fedora/Debian/Ubuntu VMs with cloud-init in seconds, with parametrized network scenarios (DHCP with DNS overrides, static IP, multi-NIC) to reproduce and test cloud-init network configuration problems. CLI or menu-driven TUI.
 
 ### [md-preview-tool](https://github.com/manumaiden/md-preview-tool)
-Local Docker tool that turns markdown into rich text you can paste into a ticketing tool that no longer understands markdown syntax but does preserve formatting. Live preview, customizable signature/templates, zero backend.
+Local Docker tool that turns markdown into rich text you can paste into a ticketing tool that no longer understands markdown syntax but does preserve formatting. Live preview, dark mode, synced scroll, customizable snippets — zero backend.
 
 ### [glucose-watch-bridge](https://github.com/manumaiden/glucose-watch-bridge)
 Self-hosted pipeline that brings FreeStyle Libre 2 CGM readings to any smartwatch that mirrors Android notifications — n8n polling, Nightscout history, ntfy push alerts with configurable thresholds, and a "pipeline down" alert. Unofficial, not a medical device.
