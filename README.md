@@ -26,6 +26,9 @@ Local Docker tool that turns markdown into rich text you can paste into a ticket
 ### [glucose-watch-bridge](https://github.com/manumaiden/glucose-watch-bridge)
 Self-hosted pipeline that brings FreeStyle Libre 2 CGM readings to any smartwatch that mirrors Android notifications — n8n polling, Nightscout history, ntfy push alerts with configurable thresholds, and a "pipeline down" alert. Unofficial, not a medical device.
 
+### [nightscout-esphome-display](https://github.com/manumaiden/nightscout-esphome-display)
+Bedside glucose display for Nightscout on a low-cost ESP32 touchscreen (Sunton ESP32-3248S035C): value, trend arrow, 3/6/24h chart and time in range, readable across a dark room. ESPHome firmware flashed from the browser, settings from a web page, optional Docker starter kit. Not a medical device.
+
 ---
 
 ## 🛠️ **Tech Stack**
