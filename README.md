@@ -29,6 +29,9 @@ Self-hosted pipeline that brings FreeStyle Libre 2 CGM readings to any smartwatc
 ### [nightscout-esphome-display](https://github.com/manumaiden/nightscout-esphome-display)
 Bedside glucose display for Nightscout on a low-cost ESP32 touchscreen (Sunton ESP32-3248S035C): value, trend arrow, 3/6/24h chart and time in range, readable across a dark room. ESPHome firmware flashed from the browser, settings from a web page, optional Docker starter kit. Not a medical device.
 
+### [coffee-water-scale](https://github.com/manumaiden/coffee-water-scale)
+ESP32 + HX711 load cell under the water bottle of a coffee machine: Alexa announces at half water and when it is time to refill, and answers "how many coffees are left". ESPHome firmware with vibration-proof readings, Home Assistant automations, parametric 3D-printed parts.
+
 ---
 
 ## 🛠️ **Tech Stack**
